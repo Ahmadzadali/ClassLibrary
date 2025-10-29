@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Murad\\source\\repos\\Class Library\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93DBF37F-A31E-440D-AEC8-A246B21E3A07}|Models\\Models.csproj|c:\\users\\murad\\source\\repos\\class library\\models\\asistant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93DBF37F-A31E-440D-AEC8-A246B21E3A07}|Models\\Models.csproj|solutionrelative:models\\asistant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93DBF37F-A31E-440D-AEC8-A246B21E3A07}|Models\\Models.csproj|c:\\users\\murad\\source\\repos\\class library\\models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93DBF37F-A31E-440D-AEC8-A246B21E3A07}|Models\\Models.csproj|solutionrelative:models\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93DBF37F-A31E-440D-AEC8-A246B21E3A07}|Models\\Models.csproj|c:\\users\\murad\\source\\repos\\class library\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93DBF37F-A31E-440D-AEC8-A246B21E3A07}|Models\\Models.csproj|solutionrelative:models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B21E7A3F-BABE-4B6B-9A42-B14D9D7DAC91}|Class Library\\Class Library.csproj|c:\\users\\murad\\source\\repos\\class library\\class library\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B21E7A3F-BABE-4B6B-9A42-B14D9D7DAC91}|Class Library\\Class Library.csproj|solutionrelative:class library\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Asistant.cs",
+              "DocumentMoniker": "C:\\Users\\Murad\\source\\repos\\Class Library\\Models\\Asistant.cs",
+              "RelativeDocumentMoniker": "Models\\Asistant.cs",
+              "ToolTip": "C:\\Users\\Murad\\source\\repos\\Class Library\\Models\\Asistant.cs*",
+              "RelativeToolTip": "Models\\Asistant.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T19:40:21.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Manager.cs",
+              "DocumentMoniker": "C:\\Users\\Murad\\source\\repos\\Class Library\\Models\\Manager.cs",
+              "RelativeDocumentMoniker": "Models\\Manager.cs",
+              "ToolTip": "C:\\Users\\Murad\\source\\repos\\Class Library\\Models\\Manager.cs*",
+              "RelativeToolTip": "Models\\Manager.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T19:40:07.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Murad\\source\\repos\\Class Library\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\Murad\\source\\repos\\Class Library\\Models\\Employee.cs",
+              "RelativeToolTip": "Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T19:39:58.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Murad\\source\\repos\\Class Library\\Class Library\\Program.cs",
+              "RelativeDocumentMoniker": "Class Library\\Program.cs",
+              "ToolTip": "C:\\Users\\Murad\\source\\repos\\Class Library\\Class Library\\Program.cs",
+              "RelativeToolTip": "Class Library\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T19:38:38.785Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
